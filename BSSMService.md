@@ -23,7 +23,7 @@ The BSSMService Is the main process that runs on a desktop or server as a servic
 <tr>
 <td>SHORTPATH</td>
 <td>~1</td>
-<td></td>
+<td>DOS 8 bit ShortPath Version</td>
 </tr>
 <tr>
 <td>TIMER_INTERVAL</td>
