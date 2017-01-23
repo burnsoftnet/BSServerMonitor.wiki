@@ -4,13 +4,12 @@ The BSSM is the main process, even though [BSSMService](BSSMService) is the one 
 
 ## Child Processes
 
--|
- |-[BSSM_PingManager](BSSM_PingManager) <br/>
- |-[DBMaint](DBMaint)  <br/>
- |-[BSSM_ColHealth](BSSM_ColHealth) <br/>
- |-[BSSM_NMAP](BSSM_NMAP) <br/>
- |-[BSSM_WebManager](BSSM_WebManager) <br/>
- |-[BSPortManager](BSPortManager) <br/>
+[BSSM_PingManager](BSSM_PingManager) <br/>
+[DBMaint](DBMaint)  <br/>
+[BSSM_ColHealth](BSSM_ColHealth) <br/>
+[BSSM_NMAP](BSSM_NMAP) <br/>
+[BSSM_WebManager](BSSM_WebManager) <br/>
+[BSPortManager](BSPortManager) <br/>
 
 ## AppSettings
 
@@ -53,6 +52,51 @@ The BSSM is the main process, even though [BSSMService](BSSMService) is the one 
 <tr>
 <td>RUNPROGRAM</td>
 <td>BSSM_PingManager.exe"</td>
+<td></td>
+</tr>
+<tr>
+<td>USE_EVENT_LOG</td>
+<td>false</td>
+<td></td>
+</tr>
+<tr>
+<td>EVENT_SOURCE</td>
+<td>BSSM Processs Manager</td>
+<td></td>
+</tr>
+<tr>
+<td>EVENT_LOG</td>
+<td>BurnSoft</td>
+<td></td>
+</tr>
+<tr>
+<td>EVENT_ID_INFO</td>
+<td>690</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
