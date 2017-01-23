@@ -4,12 +4,12 @@ The BSSM is the main process, even though [BSSMService](BSSMService) is the one 
 
 ## Child Processes
 
-[BSSM_PingManager](BSSM_PingManager)
-[DBMaint](DBMaint)
-[BSSM_ColHealth](BSSM_ColHealth)
-[BSSM_NMAP](BSSM_NMAP)
-[BSSM_WebManager](BSSM_WebManager)
-[BSPortManager](BSPortManager)
+[BSSM_PingManager](BSSM_PingManager) <br/>
+[DBMaint](DBMaint)  <br/>
+[BSSM_ColHealth](BSSM_ColHealth) <br/>
+[BSSM_NMAP](BSSM_NMAP) <br/>
+[BSSM_WebManager](BSSM_WebManager) <br/>
+[BSPortManager](BSPortManager) <br/>
 
 ## AppSettings
 
@@ -20,38 +20,38 @@ The BSSM is the main process, even though [BSSMService](BSSMService) is the one 
 <th>Description</th>
 </tr>
 <tr>
-<td></td>
-<td></td>
+<td>DEBUG</td>
+<td>false</td>
+<td>Enable Debugging Log</td>
+</tr>
+<tr>
+<td>CONSOLE</td>
+<td>false</td>
+<td>Push Messages to console window ( not useful when running as a service )</td>
+</tr>
+<tr>
+<td>LOGFILE</td>
+<td>logs\bssm.err.log</td>
+<td>Application Error Log, if it breaks, check here</td>
+</tr>
+<tr>
+<td>BUGFILE</td>
+<td>logs\bssm.debug.log</td>
+<td>Application Debug Log, extra messages are sent to this log file to allow you to see what it is doing.</td>
+</tr>
+<tr>
+<td>SHORTPATH</td>
+<td>~1</td>
+<td>DOS 8 bit ShortPath Version</td>
+</tr>
+<tr>
+<td>TIMER_INTERVAL</td>
+<td>15</td>
 <td></td>
 </tr>
 <tr>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
+<td>RUNPROGRAM</td>
+<td>BSSM_PingManager.exe"</td>
 <td></td>
 </tr>
 <tr>
