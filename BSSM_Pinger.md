@@ -1,6 +1,6 @@
 # BSSM_Pinger
 
-The BSSM_Pinger console command is a child of the BSSM_PingManager process which will ping the device that is passed to it and store the results in the database.  This process will ping the device x many times to determine if the device is up, slow or down.
+The BSSM_Pinger console command is a child of the [BSSM_PingManager](BSSM_PingManager) process which will ping the device that is passed to it and store the results in the database.  This process will ping the device x many times to determine if the device is up, slow or down.
 
 There are many pingers that will ping a device once, if it is not reachable it is down, which is usually good for small local networks, but for WANs a device can be down the first 5 pings, but up the next 2 and then down 3, which usually means that the site connection is slow, but now down.  So since it was reachable 2 out of 10 times [try=x], then the device is marked as slow, and not down.  In order for a device to be down it will have to fail all the amount set for the tries.
 
