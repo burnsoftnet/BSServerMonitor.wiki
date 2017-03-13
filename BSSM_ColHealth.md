@@ -27,9 +27,10 @@ The BSSM_ColHealth application will check the collector health to make sure it h
 <td>The collector ID number to move clients from or back to</td>
 </tr>
 </table>
-
-<b>Example: MOVE FROM MASTER TO COLLECTOR</b>
+<br/>
+<b>Example: MOVE FROM MASTER TO COLLECTOR</b><br/>
 `bssm_colhealth.exe /forcerevert /collectorid=2`
-
-<b>Example: MOVE FROM COLLECTOR TO MASTER</b>
+<br/>
+<b>Example: MOVE FROM COLLECTOR TO MASTER</b><br/>
 `bssm_colhealth.exe /forcemove /collectorid=2`
+<br/>
