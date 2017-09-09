@@ -1,0 +1,1 @@
+![](https://github.com/burnsoftnet/BSServerMonitor/blob/master/Docs/Server%20Monitor%20DB%20Layout.png)
